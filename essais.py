@@ -4,7 +4,7 @@ print(type("12"))
 print(type(12.5))
 
 # sans int 
-nombre1=input("entrer un nombre : ")
+nombre1='test'
 print(nombre1*2)
 
 # int 
