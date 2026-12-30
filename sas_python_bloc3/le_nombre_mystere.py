@@ -1,11 +1,12 @@
-essai=0
+secret=37
+essaie=0
 while True:
     n= int(input(" Entrer nombre:"))
     essai=0+1
-    if n>37:
+    if n>secret:
         print("Trop grand")
-    elif n<37:
+    elif n<secret:
         print("Trop petit") 
     else:
-        print("Bravo, trouvé en {essaie} essaie")
+        print(f"bravo,en {essaie} essaie")
         break
